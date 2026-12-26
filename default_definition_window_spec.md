@@ -117,6 +117,8 @@ $$\text{Capture}(w) = \frac{\text{bad rows within } w \text{ months}}{\text{bad 
 
 The tests do not change the selection. If a test is not met, keep the answer from the rule and state clearly that it is not statistically confirmed.
 
+Plot a histogram of the bootstrap captures for the selected window and the next shorter one, with `CAPTURE_MIN` and the confidence intervals marked.
+
 Calculate the results for both triggers, but apply the rule only to the selected one.
 
 Plot the cumulative bad rate for months 1 to 36 for both triggers, with the four windows marked. State whether the line is flattening by month 36; if it is still rising clearly, every capture figure is overstated.
@@ -130,6 +132,8 @@ Show the window each year would select with the Test 2 confidence interval of it
 ### Step 5: Conclusion
 
 One table with a row for each trigger and window (8 rows): starting rows, bad rows, distinct bad accounts, bad rate, capture, capture confidence interval, selected. One default event appears in many rows, so always show distinct accounts next to rows.
+
+Add a second table with one row per test: value, confidence interval, criterion and pass or fail, for Test 1, Test 2 and Test 2 by year.
 
 Then state the selected pair in one sentence, followed by the reasons and these limitations:
 
